@@ -1,0 +1,16 @@
+# Logo Placeholder
+
+Place your studio logo here as: logo.png
+
+Recommended specifications:
+- Format: PNG (with transparency) or JPG
+- Size: 500x500 pixels (square) or your logo's aspect ratio
+- File size: Keep under 200KB
+- Background: Transparent (PNG) preferred
+
+The logo will appear in:
+- Navigation bar (left side)
+- Footer
+- Mobile menu
+
+If no logo.png exists, a fallback "GTM" badge will be shown.

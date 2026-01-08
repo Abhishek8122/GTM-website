@@ -1,0 +1,61 @@
+---
+import '../../generated/fonts.css';
+import '../site-components/global.css';
+import '../styles/global.css';
+import Navigation from '../components/Navigation';
+import Footer from '../components/Footer';
+import FloatingSocial from '../components/FloatingSocial';
+
+const { pageClass = '' } = Astro.props;
+---
+
+<html lang="en" class={pageClass}>
+<head>
+<meta charset="utf-8" />
+<link rel="icon" type="image/png" href="/favicon.ico" />
+<meta name="viewport" content="width=device-width" />
+<meta name="generator" content={Astro.generator} />
+<title>Groove The Moves - Dance Studio</title>
+<meta name="description" content="Where passion meets rhythm. Professional dance training, vibrant community, and unforgettable performances." />
+<meta name="keywords" content="dance studio, dance classes, hip-hop, ballet, contemporary, bollywood, dance training" />
+<meta property="og:title" content="Groove The Moves - Dance Studio" />
+<meta property="og:description" content="Where passion meets rhythm. Professional dance training, vibrant community, and unforgettable performances." />
+<meta property="og:type" content="website" />
+</head>
+<body class="dark">
+<Navigation client:only="react" />
+<main class="pt-20">
+<slot />
+</main>
+<Footer client:only="react" />
+<FloatingSocial client:only="react" />
+</body>
+</html>
+
+<style is:global>
+html {
+scroll-behavior: smooth;
+}
+
+body {
+overflow-x: hidden;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+width: 10px;
+}
+
+::-webkit-scrollbar-track {
+background: var(--background);
+}
+
+::-webkit-scrollbar-thumb {
+background: var(--primary);
+border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+background: var(--accent);
+}
+</style>

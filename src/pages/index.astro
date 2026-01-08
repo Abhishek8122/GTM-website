@@ -1,0 +1,38 @@
+---
+import MainLayout from '../layouts/main.astro';
+import Hero from '../components/Hero';
+import FeaturedSections from '../components/FeaturedSections';
+import VideoCarousel from '../components/VideoCarousel';
+import TestimonialsSection from '../components/TestimonialsSection';
+import { baseUrl } from '../lib/base-url';
+---
+
+<MainLayout>
+  <Hero client:only="react" />
+  <FeaturedSections client:only="react" />
+  <VideoCarousel client:only="react" />
+  <TestimonialsSection client:only="react" />
+  
+  <section class="py-16 bg-gradient-to-b from-background to-muted">
+    <div class="container mx-auto px-4 text-center">
+      <h2 class="text-4xl font-bold mb-6 font-heading">Ready to Move?</h2>
+      <p class="text-xl mb-8 text-muted-foreground max-w-2xl mx-auto">
+        Join Groove The Moves and experience the joy of dance with expert instructors and a vibrant community.
+      </p>
+      <div class="flex gap-4 justify-center flex-wrap">
+        <a 
+          href={`${baseUrl}/join`}
+          class="bg-primary text-primary-foreground hover:bg-primary/90 px-8 py-4 rounded-lg text-lg font-button font-semibold transition-all hover:scale-105"
+        >
+          Join Now
+        </a>
+        <a 
+          href={`${baseUrl}/contact`}
+          class="bg-secondary text-secondary-foreground hover:bg-secondary/90 px-8 py-4 rounded-lg text-lg font-button font-semibold transition-all hover:scale-105"
+        >
+          Enquire Now
+        </a>
+      </div>
+    </div>
+  </section>
+</MainLayout>

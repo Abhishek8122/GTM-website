@@ -1,0 +1,8 @@
+---
+import MainLayout from '../layouts/main.astro';
+import AboutContent from '../components/AboutContent';
+---
+
+<MainLayout>
+  <AboutContent client:only="react" />
+</MainLayout>

@@ -1,0 +1,8 @@
+---
+import MainLayout from '../layouts/main.astro';
+import LocationContent from '../components/LocationContent';
+---
+
+<MainLayout>
+  <LocationContent client:only="react" />
+</MainLayout>

@@ -1,0 +1,8 @@
+---
+import MainLayout from '../layouts/main.astro';
+import ContactContent from '../components/ContactContent';
+---
+
+<MainLayout>
+  <ContactContent client:only="react" />
+</MainLayout>

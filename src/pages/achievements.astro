@@ -1,0 +1,8 @@
+---
+import MainLayout from '../layouts/main.astro';
+import AchievementsGrid from '../components/AchievementsGrid';
+---
+
+<MainLayout>
+  <AchievementsGrid client:only="react" />
+</MainLayout>

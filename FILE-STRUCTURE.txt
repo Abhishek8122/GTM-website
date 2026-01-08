@@ -1,0 +1,127 @@
+📁 GROOVE THE MOVES - FILE STRUCTURE GUIDE
+═══════════════════════════════════════════════════════════════
+
+This shows exactly where to place your files:
+
+public/
+│
+├── 📄 logo.png                          ← ADD YOUR LOGO HERE
+│   └── Requirements: 500x500px PNG
+│
+├── 📁 videos/
+│   │
+│   ├── 📹 hero-background.mp4           ← ADD HERO VIDEO HERE
+│   │   └── Requirements: 1920x1080, <10MB, 10-30 sec
+│   │
+│   └── 📁 testimonials/                 ← ADD TESTIMONIAL VIDEOS HERE
+│       ├── 📹 student-1.mp4
+│       ├── 📹 student-2.mp4
+│       ├── 📹 student-3.mp4
+│       └── 📹 ...more videos
+│           └── Requirements: 1280x720, <20MB, 30-90 sec
+│
+└── 📁 images/
+    │
+    ├── 📁 thumbnails/                   ← ADD VIDEO THUMBNAILS HERE
+    │   ├── 🖼️  student-1-thumb.jpg
+    │   ├── 🖼️  student-2-thumb.jpg
+    │   ├── 🖼️  student-3-thumb.jpg
+    │   └── 🖼️  ...more thumbnails
+    │       └── Requirements: 1280x720px, <500KB
+    │
+    └── 📁 students/                     ← ADD STUDENT PHOTOS HERE (optional)
+        ├── 🖼️  student-1.jpg
+        ├── 🖼️  student-2.jpg
+        └── 🖼️  student-3.jpg
+            └── Requirements: 400x400px, <300KB
+
+═══════════════════════════════════════════════════════════════
+
+EXAMPLE FILE NAMES:
+
+Good naming:
+✅ logo.png
+✅ hero-background.mp4
+✅ sarah-johnson.mp4
+✅ sarah-johnson-thumb.jpg
+✅ michael-chen.mp4
+
+Bad naming (don't use):
+❌ Logo.PNG (wrong case)
+❌ hero video.mp4 (has space)
+❌ testimonial_1.mp4 (not descriptive)
+❌ IMG_1234.mp4 (not descriptive)
+
+═══════════════════════════════════════════════════════════════
+
+COMPLETE EXAMPLE:
+
+public/
+├── logo.png                             ✅
+├── videos/
+│   ├── hero-background.mp4              ✅
+│   └── testimonials/
+│       ├── sarah-johnson.mp4            ✅
+│       ├── michael-chen.mp4             ✅
+│       └── priya-sharma.mp4             ✅
+└── images/
+    ├── thumbnails/
+    │   ├── sarah-johnson-thumb.jpg      ✅
+    │   ├── michael-chen-thumb.jpg       ✅
+    │   └── priya-sharma-thumb.jpg       ✅
+    └── students/
+        ├── sarah-johnson.jpg            ✅
+        ├── michael-chen.jpg             ✅
+        └── priya-sharma.jpg             ✅
+
+═══════════════════════════════════════════════════════════════
+
+WHERE TO UPDATE CODE:
+
+After adding video files, update:
+📝 src/components/TestimonialsSection.tsx
+
+Find the testimonials array (line ~13) and add:
+
+{
+  id: 1,
+  name: 'Sarah Johnson',
+  role: 'Contemporary Dancer',
+  image: '/images/students/sarah-johnson.jpg',
+  rating: 5,
+  type: 'video',
+  videoUrl: '/videos/testimonials/sarah-johnson.mp4',
+  thumbnail: '/images/thumbnails/sarah-johnson-thumb.jpg',
+}
+
+═══════════════════════════════════════════════════════════════
+
+QUICK COMMANDS TO CREATE FOLDERS:
+
+mkdir -p public/videos/testimonials
+mkdir -p public/images/thumbnails
+mkdir -p public/images/students
+
+═══════════════════════════════════════════════════════════════
+
+COPY YOUR FILES:
+
+# Copy logo
+cp /path/to/your/logo.png public/logo.png
+
+# Copy hero video
+cp /path/to/hero.mp4 public/videos/hero-background.mp4
+
+# Copy testimonial video
+cp /path/to/student-video.mp4 public/videos/testimonials/student-name.mp4
+
+# Copy thumbnail
+cp /path/to/thumbnail.jpg public/images/thumbnails/student-name-thumb.jpg
+
+═══════════════════════════════════════════════════════════════
+
+That's it! Once files are in place, your website is ready! 🚀
+
+See VIDEO-CHECKLIST.md for detailed step-by-step instructions.
+
+═══════════════════════════════════════════════════════════════
