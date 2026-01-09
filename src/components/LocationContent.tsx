@@ -2,8 +2,8 @@ import React from 'react';
 import { MapPin, Navigation, Clock, Phone, Mail } from 'lucide-react';
 
 const LocationContent = () => {
-  const studioAddress = '123 Dance Street, Studio City, ST 12345';
-  const coordinates = { lat: 34.0522, lng: -118.2437 }; // Sample coordinates (Los Angeles)
+  const studioAddress = 'Groove The Moves, Chunnambuthara, Vadakkanthara, Palakkad, Kerala 678012';
+  const coordinates = { lat: 10.78543873464721, lng: 76.64416595145333 }; // Sample coordinates (Los Angeles)
 
   const handleOpenMap = () => {
     const userAgent = navigator.userAgent || navigator.vendor;
@@ -44,7 +44,7 @@ const LocationContent = () => {
               <div className="aspect-[4/3] rounded-2xl overflow-hidden border-2 border-border bg-muted">
                 {/* Embedded Google Map */}
                 <iframe
-                  src={`https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3305.3396467133686!2d-118.24565492346567!3d34.05223731687754!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c2c75ddc27da13%3A0xe22fdf6f254608f4!2sLos%20Angeles%2C%20CA!5e0!3m2!1sen!2sus!4v1234567890123!5m2!1sen!2sus`}
+                  src={`https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d411.9696472347192!2d76.64428068591523!3d10.785412487622622!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba86f38e98ce13f%3A0xf73e5cad06f235ed!2sGROOVE%20THE%20MOVES!5e0!3m2!1sen!2sin!4v1767947795767!5m2!1sen!2sin`}
                   width="100%"
                   height="100%"
                   style={{ border: 0 }}
@@ -108,15 +108,15 @@ const LocationContent = () => {
                     <div className="space-y-2 text-sm">
                       <div className="flex justify-between">
                         <span className="text-muted-foreground">Monday - Friday</span>
-                        <span className="font-semibold">9:00 AM - 10:00 PM</span>
-                      </div>
-                      <div className="flex justify-between">
-                        <span className="text-muted-foreground">Saturday</span>
                         <span className="font-semibold">10:00 AM - 8:00 PM</span>
                       </div>
                       <div className="flex justify-between">
+                        <span className="text-muted-foreground">Saturday</span>
+                        <span className="font-semibold">8:00 AM - 8:00 PM</span>
+                      </div>
+                      <div className="flex justify-between">
                         <span className="text-muted-foreground">Sunday</span>
-                        <span className="font-semibold">10:00 AM - 6:00 PM</span>
+                        <span className="font-semibold">8:00 AM - 6:00 PM</span>
                       </div>
                     </div>
                   </div>
@@ -126,21 +126,21 @@ const LocationContent = () => {
               {/* Quick Contact Cards */}
               <div className="grid grid-cols-2 gap-4">
                 <a
-                  href="tel:+1234567890"
+                  href="tel:+91 7559983633"
                   className="p-4 rounded-xl border border-border bg-card hover:border-primary/50 transition-all hover:scale-105"
                 >
                   <Phone className="text-primary mb-2" size={20} />
                   <div className="text-xs text-muted-foreground mb-1">Call Us</div>
-                  <div className="font-semibold text-sm">+1 (234) 567-890</div>
+                  <div className="font-semibold text-sm">+91 7559983633</div>
                 </a>
 
                 <a
-                  href="mailto:info@groovethemoves.com"
+                  href="mailto:groovethemoves1@gmail.com"
                   className="p-4 rounded-xl border border-border bg-card hover:border-primary/50 transition-all hover:scale-105"
                 >
                   <Mail className="text-primary mb-2" size={20} />
                   <div className="text-xs text-muted-foreground mb-1">Email Us</div>
-                  <div className="font-semibold text-sm break-all">info@gtm.com</div>
+                  <div className="font-semibold text-sm break-all">groovethemoves1@gmail.com</div>
                 </a>
               </div>
             </div>

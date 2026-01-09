@@ -15,8 +15,8 @@ const VideoCarousel = () => {
       id: 1,
       platform: 'instagram',
       thumbnail: 'https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?w=800&q=80',
-      title: 'Contemporary Dance Performance',
-      url: 'https://instagram.com',
+      title: 'Premavathi',
+      url: 'https://www.instagram.com/reel/DSCta5Mk8Hv/?igsh=b3djNnB4dXRnYXd6',
     },
     {
       id: 2,

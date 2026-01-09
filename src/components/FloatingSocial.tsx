@@ -8,25 +8,25 @@ const FloatingSocial = () => {
     {
       icon: MessageCircle,
       label: 'WhatsApp',
-      href: 'https://wa.me/1234567890',
+      href: 'https://wa.me/7559983633',
       color: 'bg-green-500 hover:bg-green-600',
     },
     {
       icon: Phone,
       label: 'Call Us',
-      href: 'tel:+1234567890',
+      href: 'tel:+917559983633',
       color: 'bg-blue-500 hover:bg-blue-600',
     },
     {
       icon: Instagram,
       label: 'Instagram',
-      href: 'https://instagram.com',
+      href: 'https://www.instagram.com/groove_the_moves_',
       color: 'bg-pink-500 hover:bg-pink-600',
     },
     {
       icon: Youtube,
       label: 'YouTube',
-      href: 'https://youtube.com',
+      href: 'https://www.youtube.com/@Groove_the_moves',
       color: 'bg-red-500 hover:bg-red-600',
     },
   ];

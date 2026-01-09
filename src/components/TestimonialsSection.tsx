@@ -21,13 +21,13 @@ const testimonials = [
   },
   {
     id: 2,
-    name: 'Michael Chen',
+    name: 'Abhishek B',
     role: 'Hip-Hop Enthusiast',
-    image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80',
+    image: '/images/thumbnails/Abhishek-B2.jpg',
     rating: 5,
     type: 'video',
-    videoUrl: '/videos/testimonials/michael-chen.mp4',
-    thumbnail: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&q=80',
+    videoUrl: '/videos/testimonials/Abhishek-B.mp4',
+    thumbnail: '/images/thumbnails/Abhishek-B.jpg',
   },
   {
     id: 3,

@@ -6,25 +6,25 @@ const Footer = () => {
   const socialLinks = [
     {
       icon: Instagram,
-      href: 'https://instagram.com',
+      href: 'https://www.instagram.com/groove_the_moves_',
       label: 'Instagram',
       color: 'hover:text-pink-500',
     },
     {
       icon: Youtube,
-      href: 'https://youtube.com',
+      href: 'https://www.youtube.com/@Groove_the_moves',
       label: 'YouTube',
       color: 'hover:text-red-500',
     },
     {
       icon: Phone,
-      href: 'https://wa.me/1234567890',
+      href: 'https://wa.me/7559983633',
       label: 'WhatsApp',
       color: 'hover:text-green-500',
     },
     {
       icon: Mail,
-      href: 'mailto:info@groovethemoves.com',
+      href: 'mailto:groovethemoves1@gmail.com',
       label: 'Email',
       color: 'hover:text-blue-500',
     },
@@ -93,18 +93,18 @@ const Footer = () => {
             <ul className="space-y-3">
               <li className="flex items-start gap-2 text-muted-foreground">
                 <MapPin size={20} className="mt-1 flex-shrink-0 text-primary" />
-                <span>123 Dance Street, Studio City, ST 12345</span>
+                <span>Groove The Moves, Chunnambuthara, Vadakkanthara, Palakkad, Kerala 678012</span>
               </li>
               <li className="flex items-center gap-2">
                 <Phone size={20} className="text-primary" />
-                <a href="tel:+1234567890" className="text-muted-foreground hover:text-primary transition-colors">
-                  +1 (234) 567-890
+                <a href="tel:+917559983633" className="text-muted-foreground hover:text-primary transition-colors">
+                  +91 7559983633
                 </a>
               </li>
               <li className="flex items-center gap-2">
                 <Mail size={20} className="text-primary" />
-                <a href="mailto:info@groovethemoves.com" className="text-muted-foreground hover:text-primary transition-colors">
-                  info@groovethemoves.com
+                <a href="mailto:groovethemoves1@gmail.com" className="text-muted-foreground hover:text-primary transition-colors">
+                  groovethemoves1@gmail.com
                 </a>
               </li>
             </ul>

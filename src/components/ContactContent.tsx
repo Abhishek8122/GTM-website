@@ -44,8 +44,8 @@ const ContactContent = () => {
     {
       icon: Phone,
       title: 'Call Us',
-      value: '+1 (234) 567-890',
-      action: 'tel:+1234567890',
+      value: '+91 7559983633',
+      action: 'tel:+917559983633',
       description: 'Mon-Fri, 9am-9pm',
       color: 'text-blue-500',
       bgColor: 'bg-blue-500/10',
@@ -54,7 +54,7 @@ const ContactContent = () => {
       icon: MessageCircle,
       title: 'WhatsApp',
       value: 'Chat with us',
-      action: 'https://wa.me/1234567890',
+      action: 'https://wa.me/7559983633',
       description: 'Quick response',
       color: 'text-green-500',
       bgColor: 'bg-green-500/10',
@@ -62,8 +62,8 @@ const ContactContent = () => {
     {
       icon: Mail,
       title: 'Email',
-      value: 'info@groovethemoves.com',
-      action: 'mailto:info@groovethemoves.com',
+      value: 'groovethemoves1@gmail.com',
+      action: 'mailto:groovethemoves1@gmail.com',
       description: 'We reply within 24hrs',
       color: 'text-purple-500',
       bgColor: 'bg-purple-500/10',
@@ -71,7 +71,7 @@ const ContactContent = () => {
     {
       icon: MapPin,
       title: 'Visit Studio',
-      value: '123 Dance Street',
+      value: 'Groove The Moves, Chunnambuthara, Vadakkanthara, Palakkad, Kerala 678012',
       action: '/location',
       description: 'See location page',
       color: 'text-red-500',
@@ -84,14 +84,14 @@ const ContactContent = () => {
       icon: Instagram,
       name: 'Instagram',
       handle: '@groovethemoves',
-      url: 'https://instagram.com',
+      url: 'https://www.instagram.com/groove_the_moves_',
       color: 'text-pink-500',
     },
     {
       icon: Youtube,
       name: 'YouTube',
       handle: 'Groove The Moves',
-      url: 'https://youtube.com',
+      url: 'https://www.youtube.com/@Groove_the_moves',
       color: 'text-red-500',
     },
   ];
@@ -189,7 +189,7 @@ const ContactContent = () => {
                       type="tel"
                       value={formData.phone}
                       onChange={handleChange}
-                      placeholder="+1 (234) 567-890"
+                      placeholder="+91 1234567890"
                       className="mt-1"
                     />
                   </div>
@@ -357,7 +357,7 @@ const ContactContent = () => {
                       <span className="font-semibold">Quick replies</span>
                     </div>
                     <div className="flex justify-between">
-                      <span className="text-muted-foreground">Weekends</span>
+                      <span className="text-muted-foreground">Weekdays</span>
                       <span className="font-semibold">Limited support</span>
                     </div>
                   </div>
